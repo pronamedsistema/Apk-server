@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">Servidor Web</string>
+    <string name="app_tagline">Servidor HTTP local y gestor de archivos</string>
+    <string name="fgs_notification_channel_name">Estado del servidor web</string>
+    <string name="fgs_notification_channel_desc">Muestra cuando el servidor HTTP local está activo</string>
+    <string name="fgs_notification_title_running">Servidor web activo</string>
+    <string name="fgs_notification_action_stop">Detener</string>
+    <string name="fgs_notification_action_open">Abrir</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Panel</string>
+    <string name="nav_files">Archivos</string>
+    <string name="nav_logs">Registros</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Status & Dashboard -->
+    <string name="status_running">En línea</string>
+    <string name="status_starting">Iniciando…</string>
+    <string name="status_stopping">Deteniendo…</string>
+    <string name="status_stopped">Detenido</string>
+    <string name="status_error">Error</string>
+    <string name="action_start_server">Iniciar servidor</string>
+    <string name="action_stop_server">Detener servidor</string>
+    <string name="action_copy_url">Copiar</string>
+    <string name="action_share_url">Compartir</string>
+    <string name="action_open_browser">Navegador</string>
+    <string name="action_preview">Vista previa</string>
+    <string name="action_test_request">Probar respuesta</string>
+    <string name="label_local_url">Solo dispositivo</string>
+    <string name="label_lan_url">Red local (Wi-Fi)</string>
+    <string name="label_no_lan">Sin red Wi-Fi activa</string>
+    <string name="label_addresses_title">Direcciones de acceso</string>
+    <string name="label_metrics_title">Actividad en vivo</string>
+    <string name="metric_requests">Peticiones</string>
+    <string name="metric_active">Activas</string>
+    <string name="metric_sent">Datos enviados</string>
+    <string name="metric_uptime">Tiempo activo</string>
+    <string name="msg_url_copied">URL copiada al portapapeles</string>
+    <string name="msg_test_ok">Respuesta %1$d OK en %2$d ms</string>
+    <string name="msg_test_failed">No se pudo conectar: %1$s</string>
+    <string name="cd_power_toggle">Alternar estado del servidor web</string>
+    <string name="cd_copy_address">Copiar dirección</string>
+    <string name="cd_share_address">Compartir dirección</string>
+    <string name="cd_open_browser">Abrir en el navegador</string>
+    <string name="cd_open_preview">Abrir vista previa integrada</string>
+    <string name="cd_back">Volver</string>
+
+    <!-- Preview -->
+    <string name="preview_title">Vista previa</string>
+    <string name="preview_reload">Recargar</string>
+    <string name="preview_server_stopped">Inicia el servidor para cargar la vista previa local.</string>
+
+    <!-- Files -->
+    <string name="files_title">Archivos web</string>
+    <string name="files_root_label">www</string>
+    <string name="files_empty_title">Carpeta vacía</string>
+    <string name="files_empty_desc">Crea una página HTML, una subcarpeta o importa archivos desde tu dispositivo.</string>
+    <string name="files_fab_add">Añadir contenido</string>
+    <string name="files_action_new_file">Nuevo archivo</string>
+    <string name="files_action_new_folder">Nueva carpeta</string>
+    <string name="files_action_import_file">Importar archivo</string>
+    <string name="files_action_import_image">Importar imagen</string>
+    <string name="files_action_rename">Renombrar</string>
+    <string name="files_action_delete">Eliminar</string>
+    <string name="files_action_open_url">Ver en navegador</string>
+    <string name="files_dialog_new_file_title">Nuevo archivo</string>
+    <string name="files_dialog_new_folder_title">Nueva carpeta</string>
+    <string name="files_dialog_rename_title">Renombrar elemento</string>
+    <string name="files_dialog_delete_title">Eliminar elemento</string>
+    <string name="files_dialog_delete_msg">¿Seguro que deseas eliminar «%1$s»?</string>
+    <string name="files_field_name">Nombre (ej. contacto.html)</string>
+    <string name="files_field_folder">Nombre de carpeta</string>
+    <string name="files_msg_saved">Archivo guardado</string>
+    <string name="files_msg_imported">Archivo importado: %1$s</string>
+    <string name="files_msg_deleted">Elemento eliminado</string>
+    <string name="files_msg_invalid_name">Nombre no válido. Evita barras o rutas relativas.</string>
+    <string name="files_msg_binary">Este archivo es binario y no se puede editar como texto.</string>
+    <string name="editor_save">Guardar</string>
+    <string name="editor_saved_status">Guardado</string>
+    <string name="editor_unsaved_status">Sin guardar</string>
+    <string name="editor_discard_title">¿Descartar cambios?</string>
+    <string name="editor_discard_msg">Tienes cambios sin guardar en este archivo.</string>
+    <string name="editor_discard_confirm">Descartar</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Registros HTTP</string>
+    <string name="logs_clear">Limpiar</string>
+    <string name="logs_search_hint">Filtrar por ruta o IP…</string>
+    <string name="logs_filter_all">Todos</string>
+    <string name="logs_filter_errors">Errores</string>
+    <string name="logs_empty_title">Sin peticiones aún</string>
+    <string name="logs_empty_desc">Inicia el servidor y visita su URL para ver el tráfico HTTP en tiempo real.</string>
+    <string name="logs_detail_title">Detalle de petición</string>
+    <string name="logs_detail_method">Método</string>
+    <string name="logs_detail_path">Ruta</string>
+    <string name="logs_detail_status">Estado HTTP</string>
+    <string name="logs_detail_ip">IP cliente</string>
+    <string name="logs_detail_latency">Latencia</string>
+    <string name="logs_detail_bytes">Tamaño</string>
+    <string name="logs_detail_agent">User-Agent</string>
+    <string name="logs_detail_time">Hora</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_section_network">Red y puerto</string>
+    <string name="settings_port_label">Puerto HTTP</string>
+    <string name="settings_port_hint">Entre 1024 y 65535 (ej. 8080)</string>
+    <string name="settings_port_invalid">Ingresa un puerto válido entre 1024 y 65535</string>
+    <string name="settings_port_save">Aplicar puerto</string>
+    <string name="settings_restart_note">Si el servidor está activo, se reiniciará al cambiar la red o el puerto.</string>
+    <string name="settings_bind_mode">Interfaz de escucha</string>
+    <string name="settings_bind_all_title">Red local (0.0.0.0)</string>
+    <string name="settings_bind_all_desc">Accesible desde otros dispositivos en tu Wi-Fi</string>
+    <string name="settings_bind_local_title">Solo dispositivo (127.0.0.1)</string>
+    <string name="settings_bind_local_desc">Más privado: solo apps en este teléfono</string>
+    <string name="settings_section_behavior">Comportamiento HTTP</string>
+    <string name="settings_dir_listing">Listado de directorios</string>
+    <string name="settings_dir_listing_desc">Muestra archivos cuando falta index.html</string>
+    <string name="settings_spa_fallback">Modo SPA</string>
+    <string name="settings_spa_fallback_desc">Redirige rutas inexistentes a index.html</string>
+    <string name="settings_cors">Encabezados CORS</string>
+    <string name="settings_cors_desc">Permite peticiones cruzadas desde otros orígenes</string>
+    <string name="settings_cache">Caché del navegador</string>
+    <string name="settings_cache_desc">Envía Cache-Control para recursos estáticos</string>
+    <string name="settings_section_appearance">Apariencia</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_section_site">Sitio de inicio</string>
+    <string name="settings_restore_site">Restaurar sitio de ejemplo</string>
+    <string name="settings_restore_site_desc">Reescribe index.html, styles.css y app.js de bienvenida</string>
+    <string name="settings_restore_dialog_title">¿Restaurar sitio de ejemplo?</string>
+    <string name="settings_restore_dialog_msg">Se reemplazarán los archivos iniciales index.html, styles.css y app.js. Tus demás archivos no se borrarán.</string>
+    <string name="settings_restore_done">Sitio de ejemplo restaurado</string>
+    <string name="settings_section_security">Seguridad integrada</string>
+    <string name="settings_security_summary">El servidor confina las rutas estrictamente a la carpeta interna de la app, escapa HTML en listados, limita conexiones simultáneas y bloquea rutas con secuencias padre (..).</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm">Confirmar</string>
+    <string name="action_create">Crear</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_ok">Aceptar</string>
+</resources>

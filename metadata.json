@@ -1,0 +1,6 @@
+{
+  "name": "Servidor Web",
+  "description": "Servidor HTTP local para alojar sitios web estáticos, gestionar archivos y monitorear peticiones en tiempo real desde Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
